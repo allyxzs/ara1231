@@ -1,0 +1,58 @@
+{
+  "stations": [
+    {
+      "name": "Cutting",
+      "cycleMinutes": 4,
+      "waitMinutes": 2,
+      "defectsPer1000": 6,
+      "capacityPerDay": 900,
+      "demandPerDay": 720
+    },
+    {
+      "name": "Welding",
+      "cycleMinutes": 9,
+      "waitMinutes": 14,
+      "defectsPer1000": 18,
+      "capacityPerDay": 520,
+      "demandPerDay": 720
+    },
+    {
+      "name": "Painting",
+      "cycleMinutes": 7,
+      "waitMinutes": 5,
+      "defectsPer1000": 11,
+      "capacityPerDay": 640,
+      "demandPerDay": 720
+    },
+    {
+      "name": "Assembly",
+      "cycleMinutes": 6,
+      "waitMinutes": 3,
+      "defectsPer1000": 4,
+      "capacityPerDay": 800,
+      "demandPerDay": 720
+    }
+  ],
+  "causes": [
+    {
+      "cause": "Misalignment",
+      "count": 46
+    },
+    {
+      "cause": "Porosity",
+      "count": 28
+    },
+    {
+      "cause": "Scratches",
+      "count": 15
+    },
+    {
+      "cause": "Missing parts",
+      "count": 7
+    },
+    {
+      "cause": "Other",
+      "count": 4
+    }
+  ]
+}
